@@ -1,0 +1,405 @@
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+/* /Fonts/ */
+
+:root {
+    --white-blue: #002A48;
+    --dark-blue: #001b2e;
+    --white-yellow: #F7DBA7;
+    --dark-yellow: #dece7f;
+    --degree-of-orange: #FFB775;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    scroll-behavior: smooth;
+}
+body {
+    color: var(--dark-blue)
+}
+/* Header */
+header {
+    background-color: var(--white-yellow);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding: 20px 50px;
+    column-gap: 50px;
+    align-items: center;
+    z-index: 1020;
+    position: fixed;
+    width: 100%;
+}
+
+a {
+    text-decoration: none;
+    text-transform: capitalize;
+}
+header a {
+    color: var(--dark-blue);
+}
+header a:hover {
+    color: white;
+}
+#logo {
+    font-size: 2rem;
+    text-align: center;
+    line-height: 0.8rem;
+    font-weight: 800;
+}
+#logo span{
+    font-size: 0.6rem;
+    font-weight: 400;
+}
+
+.main-btn {
+    background-color: var(--white-blue);
+    color: white;
+    padding: 10px 15px;
+    border-radius: 25px;
+}
+.main-btn:hover {
+    background-color: white;
+    color: var(--dark-blue);
+
+}
+nav a {
+    margin-right: 25px;
+}
+header input[type="search"] {
+    padding: 10px 10px;
+    border-radius: 25px;
+    border: 2px solid var(--dark-yellow);
+    outline: none;
+    font-size: 0.8rem;
+    width: 15rem;
+    text-transform: capitalize;
+}
+header input[type="search"]:focus {
+    border: 2px solid var(--dark-blue);
+    padding: 10px 10px;
+    border-radius: 25px;
+    outline: none;
+}
+header select {
+    border: 2px solid transparent;
+    color: var(--dark-blue);
+    font-size: 1rem;
+    font-weight: 600;
+    background-color: var(--white-yellow);
+}
+header select:focus {
+    border: 2px solid var(--white-blue);
+    border-radius: 8px;
+}
+header select:hover {
+    color: var(--white-blue);
+    cursor: pointer;
+}
+/* /Header/ */
+/* Main Section */
+section {
+    padding: 150px ;
+}
+#main-section {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    column-gap: 100px;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--white-yellow);
+    padding-bottom: 0;
+    height: 100vh;
+    overflow: hidden;
+}
+.second-btn {
+    background-color: transparent;
+    color: var(--dark-blue);
+    border: 2px solid var(--dark-blue);
+    padding: 10px 15px;
+    border-radius: 25px;
+    max-height: 50px;
+}
+.second-btn:hover {
+    color: white;
+    border-color: white;
+}
+.main-se-btns {
+    margin-top: 30px;
+}
+#main-section .txt-h {
+    font-size: 3.5rem;
+    font-weight: 600;
+}
+#main-section .txt-sh {
+    font-size: 2.6rem;
+    font-weight: 500;
+}
+.main-se-img-container {
+    display: flex;
+    align-self: flex-end;
+}
+.main-se-img-container img {
+    height: 100%; 
+    position: relative;
+    z-index: 1;
+}
+.main-se-details {
+    margin-bottom: 150px;
+    position: relative;
+    z-index: 1;
+}
+.main-se-details::before {
+    content: "";
+    background-color: var(--white-blue);
+    width: 120%;
+    height: 330%;
+    border-radius: 35px;
+    position: absolute;
+    z-index: -1;
+    top: 50%;
+    left: 0;
+    transform: translateY(10%) translateX(80%) rotate(15deg);
+}
+.main-se-details::after {
+    content: "";
+    background-color: var(--degree-of-orange);
+    width: 120%;
+    height: 330%;
+    border-radius: 35px;
+    position: absolute;
+    z-index: -1;
+    top: 50%;
+    left: 0;
+    transform: translateY(5%) translateX(83%) rotate(25deg);
+}
+/* /Main Section/ */
+
+/* Buy Dog Section */
+.buy-a-dog-section {
+    padding-top: 50px;
+    background-color: #f3f3f3;
+}
+.buy-a-dog-section .section-header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.buy-a-dog-section .section-header p {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+.buy-a-dog-section .section-header p span {
+    font-size: 1.3rem;
+    font-weight: 400;
+}
+.buy-a-dog-section .section-body {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 40px;
+}
+.card {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: space-between;
+    width: fit-content;
+    row-gap: 15px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 5px 25px rgba(1 1 1/25%);
+    transition: 0.4s ease;
+
+}
+.card:hover {
+    transform: scale(1.1);
+}
+.card img {
+    width: 300px;
+}
+.card-details .d-type,
+.d-price {
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+.card-details .d-details {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: gray;
+}
+/* /Buy Dog Section/ */
+/* Girl And Dog */
+.girl-and-dog .container {
+    background-color: var(--white-blue);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    column-gap: 50px;
+    border-radius: 10px;
+    overflow: hidden;
+    padding-top: 50px;
+}
+.girl-and-dog img {
+    position: relative;
+    z-index: 50;
+}
+.girl-and-dog .g-d-details {
+    position: relative;
+    z-index: 20;
+}
+.girl-and-dog .g-d-details::after {
+    content: "";
+    background-color: #ead9b9;
+    width: 120%;
+    height: 330%;
+    border-radius: 35px;
+    position: absolute;
+    z-index: -1;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%) rotate(35deg);
+}
+.girl-and-dog .g-d-details::before {
+    content: "";
+    background-color: rgb(2, 2, 47);
+    width: 120%;
+    height: 330%;
+    border-radius: 35px;
+    position: absolute;
+    z-index: -1;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%) translateX(-150%) rotate(35deg);
+}
+/* /Girl And Dog/ */
+
+/* Our Products */
+#our-products {
+    padding-top: 50px;
+    background-color: #f3f3f3;
+}
+#our-products .section-header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+#our-products .section-header p {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+#our-products .section-header p span {
+    font-size: 1.3rem;
+    font-weight: 400;
+}
+#our-products .section-body {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 40px;
+}
+.gift {
+    padding: 5px;
+    background-color: var(--degree-of-orange);
+    text-align: center;
+    border-radius: 8px;
+}
+/* /Our Products/ */
+/* Footer */
+footer {
+    padding: 150px;
+    background-color: var(--white-yellow);
+    padding-bottom: 40px;
+}
+footer nav a ,
+footer i {
+    color: black;
+}
+footer nav a:hover,
+footer i:hover {
+    color: white;
+}
+footer .links {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+.footer-icons {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.regist {
+    display: flex;
+    flex-direction: row;
+    padding: 50px;
+    background-color: var(--white-blue);
+    justify-content: space-between;
+    color: white;
+    align-items: center;
+    border-radius: 25px;
+}
+.enter-email {
+    background-color: white;
+    padding: 30px;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+.enter-email input {
+    width: 500px;
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 8px;
+    margin-right: 5px;
+}
+.footer-btn {
+    border-radius: 4px;
+}
+.regist p {
+    font-size: 1.8rem;
+}
+.footer-of-footer {
+    color: gray;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    margin-top: 50px;
+}
+.footer-of-footer a {
+    color: gray;
+}
+.footer-of-footer a:hover{
+    color: var(--dark-blue);
+}
+footer #logo {
+    color: var(--dark-blue);
+}
+footer #logo:hover {
+    color: white;
+}
+.footer-of-footer div:last-child {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+/* /Footer/ */
